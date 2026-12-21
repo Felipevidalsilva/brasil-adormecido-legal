@@ -1,46 +1,80 @@
 ---
-titulo: O Tempo da Graça: quando a Inquisição chegou à Bahia
-tipo: terror
+titulo: Felipa e Paula: as cartas de amor que a Inquisição leu em voz alta
+tipo: romance
 publicar: 2026-12-23 12:00
-resumo: Salvador, 1591. Trinta dias para confessar tudo. Depois disso, quem fosse denunciado estava por conta própria.
+resumo: Salvador, 1591. Duas mulheres casadas, dois anos de cartas ardentes. E um homem de preto que chegou de Lisboa para ouvir tudo.
 fontes: "Confissões da Bahia" e "Denunciações da Bahia" (Primeira Visitação do Santo Ofício, 1591-1593); Ronaldo Vainfas, "Trópico dos Pecados".
 ---
-Salvador, junho de 1591.
+Salvador, 1591. Uma casa da cidade alta, tarde da noite.
 
-Um navio chega de Lisboa trazendo um homem vestido de preto. Ele se chama Heitor Furtado de Mendonça. É visitador do Santo Ofício: a Inquisição.
+O marido dorme. A casa inteira dorme. Só uma vela continua acesa, num canto do quarto.
 
-Não há fogueira no Brasil. Mas há algo quase tão assustador.
+Paula de Siqueira, mulher casada, abre um papel dobrado várias vezes. Ela já leu aquela carta muitas vezes. Sabe algumas linhas de cor.
 
-Os sinos tocam. A cidade é chamada para a Sé. Do púlpito, é lido um édito: a partir daquele dia, começa o "Tempo da Graça". Trinta dias.
+A letra é de outra mulher. Também casada. O nome dela é Felipa de Souza.
 
-Quem confessar seus pecados contra a fé, por vontade própria, dentro desse prazo, terá pena leve.
+As palavras são quentes demais para o papel. Falam de saudade. Falam de desejo. Falam de coisas que nenhuma mulher da Bahia deveria escrever para outra.
 
-Quem não confessar, e for denunciado por outra pessoa depois, enfrentará o tribunal.
+Há dois anos chegam cartas assim.
 
-Naquela noite, em centenas de casas de Salvador, ninguém dorme. Maridos olham para esposas. Vizinhos olham para vizinhos. Escravizados olham para senhores.
+Paula aproxima a vela. Deveria queimar a carta. Seria tão fácil.
 
-Porque todo mundo tem um segredo.
+Mas aproxima o papel do rosto, e não do fogo.
 
-E todo mundo sabe o segredo de alguém...
+Mas naquele ano, um navio chega de Lisboa trazendo um homem vestido de preto. Ele se chama Heitor Furtado de Mendonça. É visitador do Santo Ofício. A Inquisição.
+
+Os sinos da Sé começam a tocar. A cidade é chamada à igreja. Do púlpito, um édito é lido em voz alta. Começa o Tempo da Graça: um prazo para confessar.
+
+Quem confessar seus pecados por vontade própria terá pena leve.
+
+Quem calar, e for denunciado depois, vai enfrentar o tribunal.
+
+Naquela noite, Paula olha para a carta. Olha para a vela.
+
+E entende que alguém, naquela cidade, também sabe...
 
 ===CONTINUA===
 
-Nas semanas seguintes, uma fila se formou diante da mesa do visitador. Um escrivão anotava tudo, palavra por palavra. Esses papéis sobreviveram até hoje, e são uma das janelas mais íntimas que existem para a vida no Brasil do século 16.
+Nas semanas seguintes, uma fila se formou diante da mesa do visitador.
 
-Ali aparecem cristãos-novos acusados de guardar o sábado judeu em segredo, trocando a roupa de cama na sexta-feira. Homens que tinham blasfemado num jogo de cartas. Gente que comeu carne na Quaresma. Casados que tinham outra esposa em Portugal.
+Um escrivão anotava tudo, palavra por palavra. Esses papéis sobreviveram até hoje. São uma das janelas mais íntimas que existem para a vida no Brasil do século 16. E foi neles que a história de Felipa e Paula ficou guardada.
 
-E aparecem os pecados da carne, contados com uma franqueza que espanta quem lê.
+Paula foi até a mesa e confessou.
 
-O caso mais famoso é o de Felipa de Souza, uma mulher casada de Salvador. Outras mulheres confessaram ou foram denunciadas por terem tido amores com ela. Uma delas, Paula de Siqueira, também casada, contou ao visitador que Felipa lhe mandava cartas de amor durante dois anos, cheias de palavras ardentes, e que um dia foi visitá-la em casa e as duas ficaram sozinhas no quarto. Paula confessou ainda outro "pecado": tinha em casa e lia em voz alta um livro proibido de romances, a "Diana", de Jorge de Montemor.
+Contou ao visitador que, durante dois anos, Felipa lhe mandou cartas de amor. Cartas cheias de palavras ardentes. Contou que, um dia, Felipa foi visitá-la em casa. E que as duas ficaram sozinhas no quarto.
 
-O visitador ouviu tudo, anotou tudo e decidiu.
+O escrivão anotou. O visitador ouviu.
 
-Em 1592, Felipa de Souza foi levada pelas ruas de Salvador, descalça, com uma vela acesa na mão, enquanto a sentença era lida em público. Depois foi açoitada e condenada ao degredo, expulsa para sempre da capitania. Nunca mais se ouviu falar dela.
+Pense na cena. Uma sala abafada, de paredes grossas. Um homem de preto sentado. Uma pena arranhando o papel. E uma mulher contando, em voz baixa, a tarde em que a porta do quarto se fechou. Ninguém ali precisava imaginar as mãos, o calor, a respiração presa, o vestido afrouxado. Ou talvez todos imaginassem.
 
-O mais assustador do Tempo da Graça não era o castigo. Era o que ele fazia com a cidade. Muita gente não foi confessar por culpa, mas por medo de ser denunciada primeiro. Para se proteger, acusava. Uma briga de vizinhos virava denúncia. Uma sogra que não gostava da nora virava testemunha. Um amante abandonado virava delator.
+Tudo o que foi segredo virava documento.
 
-A visitação passou depois por Pernambuco, Itamaracá e Paraíba. Foram mais de mil confissões e denúncias registradas.
+Paula ainda confessou outro pecado: tinha em casa, e lia em voz alta, um livro proibido de romances, a "Diana", de Jorge de Montemor. Histórias de amores impossíveis, lidas à luz de vela, numa cidade onde amar já era perigoso.
+
+Felipa não teve só uma amante. Outras mulheres de Salvador também confessaram ou foram denunciadas por terem tido amores com ela. O nome dela passou de boca em boca, de confissão em confissão.
+
+E esse era o verdadeiro terror do Tempo da Graça.
+
+Muita gente não ia até a mesa por culpa. Ia por medo de ser denunciada primeiro. Para se salvar, entregava os outros. Uma briga de vizinhos virava denúncia. Uma sogra virava testemunha. Uma amante assustada virava prova.
+
+Imagine dormir ao lado de alguém sabendo que, amanhã cedo, essa pessoa pode ir até a Sé e contar tudo.
+
+Em 1592, o visitador decidiu.
+
+Felipa de Souza foi levada pelas ruas de Salvador, descalça, com uma vela acesa na mão, enquanto a sentença era lida em público. A cidade parou para olhar. As mesmas janelas que tinham visto suas cartas passarem agora viam seus pés no chão de terra.
+
+Depois foi açoitada. E condenada ao degredo, expulsa para sempre da capitania.
+
+Nunca mais se ouviu falar dela.
+
+A visitação seguiu depois para Pernambuco, Itamaracá e Paraíba. Foram mais de mil confissões e denúncias registradas.
 
 Hoje, o nome de Felipa de Souza batiza um prêmio internacional de direitos humanos. A mulher que a Bahia expulsou virou símbolo.
 
-E os papéis do escrivão continuam lá, nos arquivos da Torre do Tombo, em Lisboa, guardando os segredos que uma cidade inteira entregou, com medo, num mês de 1591.
+Mas os papéis do escrivão continuam lá, nos arquivos da Torre do Tombo, em Lisboa.
+
+E em algum lugar daquelas folhas amareladas estão as palavras de duas mulheres que se amaram escondido, numa cidade que tinha medo de tudo.
+
+Uma escreveu as cartas.
+
+A outra guardou cada palavra. E, no fim, foi a própria voz dela que as entregou.

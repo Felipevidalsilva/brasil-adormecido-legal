@@ -1,50 +1,58 @@
 ---
-titulo: Maria de Déa: a mulher que largou o marido para seguir Lampião
+titulo: Maria de Déa: a noite em que ela subiu no cavalo do Rei do Cangaço
 tipo: romance
 publicar: 2027-01-06 12:00
-resumo: Em 1929, no sertão da Bahia, uma moça infeliz no casamento ficou frente a frente com o homem mais temido do Nordeste.
+resumo: Sertão da Bahia, 1930. Uma mulher casada abre a porta de madrugada. Lá fora, o homem mais temido do Nordeste espera. Ela não olha para trás.
 fontes: Frederico Pernambucano de Mello, "Guerreiros do Sol" (1985); Adriana Negreiros, "Maria Bonita: sexo, violência e mulheres no cangaço" (2018).
 ---
-Sertão da Bahia, 1929. Região de Santo Antônio da Glória, perto do rio São Francisco.
+Sertão da Bahia, 1930. Região de Santo Antônio da Glória, perto do rio São Francisco.
 
-A seca castiga a caatinga. As casas são de taipa, as cercas de pau, e as notícias chegam de boca em boca.
+A noite na caatinga não é silenciosa. Tem grilo, tem vento seco nos galhos, tem cachorro latindo longe. E tem o barulho que todo sertanejo aprende a temer: cascos de cavalo na estrada, quando ninguém devia estar viajando.
 
-Uma moça de 18 anos vive presa num casamento que não escolheu direito. O marido é sapateiro, chama-se José Miguel, e todos o conhecem como Zé de Neném. As brigas são constantes. Ela vive voltando para a casa dos pais.
+Numa casa de taipa, uma mulher está acordada.
 
-Ela se chama Maria Gomes de Oliveira. A mãe dela é conhecida como dona Déa.
+Ela se chama Maria Gomes de Oliveira. É mulher feita, casada com um sapateiro, José Miguel, que todos chamam de Zé de Neném. O casamento é feito de brigas. Ela vive voltando para a casa dos pais. A mãe dela é conhecida como dona Déa.
 
-Por aqueles dias, corre pela região um nome que faz o sertão inteiro baixar a voz. Lampião está por perto, com o bando.
+Maria já ouviu falar daquele homem a vida inteira. Os anéis em todos os dedos. O perfume francês no meio da poeira. O olho cego. As histórias de sangue que fazem as velhas se benzerem.
 
-Conta-se que Maria já falava dele antes de conhecê-lo. Que guardava as histórias, os boatos, as fotos que apareciam nos jornais.
+E ela já o viu de perto. Uma vez, meses antes, quando ele parou diante da casa dos pais dela e ficou olhando mais tempo do que devia.
 
-Numa tarde, cavaleiros de chapéu de couro se aproximam da casa dos pais dela.
+Agora os cascos param do lado de fora.
 
-E o homem que desce do cavalo, de óculos redondos e olhar desconfiado, para diante da porta...
+Maria levanta. Não acende a lamparina. Pega uma trouxa pequena que ela já tinha deixado pronta.
+
+A mão dela encosta na tranca da porta.
+
+E, do outro lado da madeira, uma voz rouca chama o nome dela, baixinho...
 
 ===CONTINUA===
 
-O encontro entre Maria e Lampião virou lenda, e como toda lenda tem várias versões. Numa delas, a própria mãe teria contado a ele que a filha era sua admiradora. Em outra, foi Maria quem puxou conversa. O que todas as versões concordam é que algo aconteceu naquela visita.
+Não há registro do que foi dito naquela porta. O encontro entre Maria e Lampião virou lenda, e lenda tem muitas versões. Numa, foi a mãe quem contou a ele que a filha o admirava. Noutra, foi a própria Maria que puxou conversa, sem medo nenhum. Todas concordam que ele foi embora da primeira visita. E que voltou.
 
-Virgulino Ferreira da Silva tinha pouco mais de 30 anos. Era chefe de cangaço havia quase uma década. Tinha fama de cruel, de esperto e de vaidoso: usava anéis em vários dedos, perfume francês e lenços bordados. Era cego de um olho. E, pelo que se sabe, nunca tinha levado uma mulher para o bando.
+Virgulino Ferreira da Silva tinha pouco mais de 30 anos. Chefiava o cangaço havia quase uma década. Era cruel, esperto e vaidoso. E, até ali, nunca tinha levado uma mulher para o bando.
 
-Até aquele momento, o cangaço era um mundo de homens. Mulheres eram vítimas, reféns, motivo de vingança. Nunca companheiras.
+O cangaço era um mundo de homens. Mulheres eram vítimas, reféns, motivo de vingança. Nunca companheiras.
 
-Lampião foi embora. Mas voltou.
+Em 1930, Maria largou o marido, deixou a casa e subiu no cavalo dele. Sem igreja. Sem festa. Sem olhar para trás.
 
-Em 1930, Maria tomou a decisão que mudou a própria vida e a história do cangaço. Largou o marido, deixou a casa, e partiu com Lampião pela caatinga. Não houve casamento na igreja, não houve festa. Houve uma moça que subiu num cavalo e não olhou para trás.
+No bando, ninguém a chamava de Maria Bonita. Esse nome veio depois, da imprensa. Entre os cangaceiros, ela era Maria de Déa.
 
-No bando, ela não era chamada de Maria Bonita. Esse apelido veio depois, pela imprensa. Entre os cangaceiros, ela era Maria de Déa, filha de dona Déa.
+Imagine as noites dos anos seguintes. Maria já com vinte e poucos anos, o cabelo solto depois de um dia inteiro de poeira. A fogueira baixa. O cheiro de couro, de suor, de perfume caro misturado com fumaça. Os outros cangaceiros dormindo longe, por respeito ou por medo. Ele tirando os óculos redondos. Ela tirando os anéis dos dedos dele, um por um.
 
-A entrada dela abriu a porta para outras mulheres. Logo depois, outros cangaceiros também passaram a ter companheiras no bando. Algumas entraram por vontade própria. Outras foram levadas à força, e essa é uma parte da história que pesquisadoras como Adriana Negreiros fazem questão de lembrar. O cangaço nunca foi um conto de fadas.
+E, no meio de tudo, o som que nunca ia embora: o estalo de um galho na escuridão, que podia ser um bicho ou podia ser a volante.
 
-Mas, entre Lampião e Maria, os relatos falam de um casal de verdade. Ela costurava, cuidava dos ferimentos, dançava xaxado nas noites de acampamento. Ele, que confiava em pouca gente, confiava nela. Viviam em movimento, dormindo no chão, comendo o que havia, sempre com a volante no rastro.
+Os relatos falam de um casal de verdade. Ela costurava, cuidava das feridas, dançava xaxado nas noites de acampamento. Ele, que não confiava em quase ninguém, confiava nela. Dormiam no chão, comiam o que havia, amavam como quem não sabe se vai ter amanhã.
 
-E foi nessa vida de fuga que nasceu a filha dos dois, Expedita, em 1932. Uma criança não podia sobreviver no cangaço. Ainda bebê, Expedita foi entregue a uma família de confiança para ser criada longe das armas. Os pais a visitavam quando podiam, em segredo.
+A entrada de Maria abriu a porta para outras mulheres no cangaço. Algumas foram por vontade própria. Outras foram levadas à força, e essa é uma parte da história que pesquisadoras como Adriana Negreiros fazem questão de lembrar. O cangaço nunca foi conto de fadas.
 
-Maria ficou com Lampião por oito anos. Oito anos de caatinga, de tiroteios, de noites sem saber se haveria manhã.
+Em 1932, nasceu a filha dos dois, Expedita. Uma criança não sobreviveria naquela vida. Ainda bebê, foi entregue a uma família de confiança. Os pais a visitavam quando podiam, em segredo, de madrugada.
 
-Como essa história terminou, o Brasil inteiro sabe. Já contamos aqui no blog.
+Maria ficou com Lampião por oito anos.
 
-Mas antes de qualquer fim houve aquela tarde de 1929, em que uma moça infeliz abriu a porta da casa dos pais e decidiu que a vida dela não ia terminar dentro de um casamento sem amor.
+O fim chegou em 28 de julho de 1938, na grota de Angicos, em Sergipe. A volante cercou o acampamento ao amanhecer. Lampião, Maria e outros cangaceiros foram mortos. As cabeças deles foram cortadas, expostas em público e depois guardadas durante décadas num instituto em Salvador, antes de finalmente serem enterradas.
 
-Ela escolheu o perigo. E escolheu de olhos abertos.
+Pense nisso por um momento. O rosto que ele olhou à luz da fogueira, exposto aos olhos de estranhos, por anos, longe de qualquer cova.
+
+Ela tinha escolhido o perigo. Escolheu de olhos abertos.
+
+E há quem diga que, nas noites sem lua da caatinga, quando os cascos de um cavalo soam na estrada vazia, alguma mulher sempre acorda, sem saber por quê, com a mão já encostada na tranca da porta.

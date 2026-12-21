@@ -1,7 +1,7 @@
 :root{
-  --fundo:#0d0a0b;--fundo2:#16110f;--papel:#1c1513;--linha:#33261f;
+  --fundo:#070506;--fundo2:#100b0b;--papel:#130e0e;--linha:#33261f;
   --texto:#ece3d6;--suave:#b5a796;--ouro:#c9a45c;--sangue:#a3242b;--rosa:#c2557a;
-  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --titulo:Cinzel,"Cormorant Garamond",Georgia,serif;--musgo:#6fae95;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -16,6 +16,7 @@ img,iframe{max-width:100%}
 .selo{display:inline-block;font:600 .7rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ouro);border:1px solid rgba(201,164,92,.45);padding:.45em .8em;border-radius:99px}
 .tipo-terror .selo{color:#e0646a;border-color:rgba(224,100,106,.5)}
 .tipo-romance .selo{color:#e48aa8;border-color:rgba(228,138,168,.5)}
+.tipo-lenda .selo{color:var(--musgo);border-color:rgba(111,174,149,.5)}
 
 /* topo */
 .topo{position:sticky;top:0;z-index:20;background:rgba(13,10,11,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
@@ -136,3 +137,50 @@ h2{font-family:var(--serif)}
 .rodape-marca{font:700 1.4rem var(--serif);color:var(--texto);margin:0}
 .rodape-links{display:flex;gap:18px;flex-wrap:wrap}
 .rodape-links a{color:var(--suave)}
+
+/* ===== atmosfera (v2) ===== */
+body{background:
+  radial-gradient(ellipse at 50% -10%,rgba(120,20,28,.22),transparent 55%),
+  radial-gradient(ellipse at 50% 120%,rgba(0,0,0,.9),transparent 60%),var(--fundo)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;box-shadow:inset 0 0 180px 60px rgba(0,0,0,.85)}
+.topo,.modal-fundo,.aviso{z-index:30}
+.marca-nome,.capa h1,.lista h2,.mais h2,.clube h2,.historia-topo h1,.rodape-marca,.modal h2{font-family:var(--titulo);letter-spacing:.02em}
+.capa h1{font-weight:500;font-size:clamp(2rem,4.6vw,3.4rem);text-shadow:0 0 40px rgba(163,36,43,.35)}
+.historia-topo h1{font-weight:500;font-size:clamp(1.7rem,4vw,2.6rem)}
+.capa{position:relative;overflow:hidden;padding:96px 0 72px;background:none}
+.capa::before{content:"";position:absolute;inset:-20% -50%;background:
+  radial-gradient(ellipse 40% 25% at 30% 60%,rgba(200,190,180,.06),transparent 70%),
+  radial-gradient(ellipse 35% 20% at 70% 40%,rgba(200,190,180,.05),transparent 70%),
+  radial-gradient(ellipse 50% 30% at 50% 80%,rgba(200,190,180,.05),transparent 70%);
+  animation:nevoa 38s linear infinite alternate;pointer-events:none}
+@keyframes nevoa{from{transform:translateX(-6%)}to{transform:translateX(6%)}}
+.vela{position:absolute;right:8%;top:-60px;width:520px;height:520px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,170,90,.16),rgba(163,36,43,.08) 40%,transparent 70%);animation:chama 4s ease-in-out infinite}
+@keyframes chama{0%,100%{opacity:.85;transform:scale(1)}30%{opacity:1;transform:scale(1.03)}55%{opacity:.7;transform:scale(.98)}80%{opacity:.95}}
+.sobretitulo{color:#d0485a}
+.destaque{background:linear-gradient(160deg,#1d0f10,#080506);border-color:#3a1c1c;box-shadow:0 0 60px rgba(163,36,43,.15)}
+.destaque.tipo-lenda::after{background:radial-gradient(circle,rgba(111,174,149,.35),transparent 70%)}
+.destaque h2{font-family:var(--titulo);font-weight:500;font-size:1.6rem;line-height:1.25}
+.cartao{background:var(--papel);border-color:#2a1b19}
+.cartao:hover{border-color:#6b2a2a;box-shadow:0 0 30px rgba(163,36,43,.18)}
+.cartao-capa{height:150px;overflow:hidden;background:radial-gradient(circle at 70% 60%,#3a1214,#0a0607 70%)}
+.cartao.tipo-romance .cartao-capa{background:radial-gradient(circle at 70% 60%,#4a1530,#0b0609 70%)}
+.cartao.tipo-lenda .cartao-capa{background:radial-gradient(circle at 70% 60%,#123329,#050807 70%)}
+.cartao.tipo-video .cartao-capa{background:radial-gradient(circle at 70% 60%,#3b2e14,#0a0806 70%)}
+.emblema{position:absolute;right:18px;bottom:10px;width:92px;height:92px;color:rgba(236,227,214,.22);transition:color .4s,transform .4s}
+.emblema svg,.emblema-grande svg{width:100%;height:100%}
+.cartao:hover .emblema{color:rgba(236,227,214,.45);transform:scale(1.06) rotate(-3deg)}
+.nevoa{position:absolute;inset:auto -20% -30% -20%;height:70%;background:radial-gradient(ellipse at 50% 100%,rgba(220,210,200,.10),transparent 70%);animation:nevoa 14s ease-in-out infinite alternate}
+.cartao h3{font-family:var(--serif)}
+.emblema-grande{display:block;width:56px;height:56px;margin:0 auto 10px;color:#a3242b;animation:chama 5s ease-in-out infinite}
+.emblema-grande.tipo-romance{color:#c2557a}.emblema-grande.tipo-lenda{color:var(--musgo)}
+.historia-topo{padding-top:64px}
+.portao-chamada{font-family:var(--titulo);font-style:normal;font-weight:500;font-size:1.15rem;letter-spacing:.06em;color:#d0485a}
+.texto p{color:#e4dacd}
+.modal{background:linear-gradient(170deg,#170c0d,#080506);border-color:#4a2323;box-shadow:0 0 80px rgba(163,36,43,.25),0 30px 80px rgba(0,0,0,.7)}
+.clube{background:radial-gradient(ellipse at 20% 0%,rgba(163,36,43,.3),transparent 60%),#0c0708;border-color:#3a1c1c}
+.filtros button.ativo{background:#a3242b;border-color:#a3242b;color:#fff}
+::selection{background:#a3242b;color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

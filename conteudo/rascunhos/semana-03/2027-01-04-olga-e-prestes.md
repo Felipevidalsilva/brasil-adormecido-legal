@@ -1,58 +1,62 @@
 ---
-titulo: Olga e Prestes: o casal de mentira que virou amor de verdade
+titulo: Olga e Prestes: a lua de mel falsa que virou o amor mais perigoso do Brasil
 tipo: romance
 publicar: 2027-01-04 12:00
-resumo: Em 1934, uma jovem alemã recebeu uma missão: proteger o homem mais procurado do Brasil. Eles fingiriam ser marido e mulher.
+resumo: Ela tinha uma arma e uma ordem: fingir ser a esposa dele. Só não estava nas ordens o que aconteceria quando a porta da cabine se fechasse.
 fontes: Fernando Morais, "Olga" (1985); Anita Leocádia Prestes, "Olga Benario Prestes: uma comunista nos arquivos da Gestapo" (2017).
 ---
-Moscou, fim de 1934. Inverno de neve alta e noites que começam no meio da tarde.
+Moscou, fim de 1934. A neve cobre as janelas e a noite começa às quatro da tarde.
 
-Uma mulher de 26 anos recebe uma missão. Ela se chama Olga Benário. Nasceu em Munique, numa família judia de classe alta, e fugiu da Alemanha depois de participar de uma ação ousada para libertar um companheiro da prisão. É comunista, sabe atirar e fala várias línguas.
+Numa sala aquecida a lenha, uma mulher de 26 anos recebe uma missão. Chama-se Olga Benário. Nasceu em Munique, numa família judia rica, e fugiu da Alemanha depois de ajudar a arrancar um companheiro de dentro de uma prisão. É comunista, alta, sabe atirar e fala várias línguas.
 
-A missão é proteger um homem.
+A missão tem nome e sobrenome.
 
-Ele tem 36 anos, é brasileiro, ex-capitão do Exército, e atravessou o interior do Brasil a pé, à frente de uma coluna rebelde que levou o nome dele. Chama-se Luís Carlos Prestes. A imprensa o chama de Cavaleiro da Esperança.
+Ele tem 36 anos, é brasileiro, ex-capitão do Exército, e cruzou o interior do Brasil a pé à frente de uma coluna rebelde que leva o nome dele. Luís Carlos Prestes. Os jornais o chamam de Cavaleiro da Esperança.
 
-Prestes precisa voltar ao Brasil em segredo. Olga vai junto, como guarda-costas.
+Prestes precisa voltar ao Brasil em segredo. Olga vai junto, para protegê-lo.
 
-Para não chamar atenção, os dois vão viajar com documentos falsos. Vão se apresentar como um casal português, recém-casado, em lua de mel.
+E há um detalhe nas ordens. Para não levantar suspeita, os dois vão viajar como um casal português recém-casado. Em lua de mel.
 
-Vão dividir cabines, quartos de hotel, mesas de jantar.
+Vão dividir cabines estreitas de navio. Quartos de hotel com uma cama só. Jantares à luz de vela diante de estranhos que esperam ver um beijo.
 
-Ele é tímido e nunca teve uma namorada.
+Conta o biógrafo Fernando Morais que ele, o herói de mil batalhas, nunca teve uma namorada.
 
-Ela não é nem um pouco tímida...
+Ela, ao contrário, não tem medo de nada.
+
+Na primeira noite da viagem, Olga fecha a porta da cabine, tira o casaco devagar e olha para ele...
 
 ===CONTINUA===
 
-A viagem foi longa. Passou por vários países da Europa e cruzou o Atlântico. Semanas de convivência forçada, de fingir intimidade diante de estranhos, de dividir um quarto e uma mentira.
+Ninguém sabe o que foi dito naquela primeira noite. Talvez nada. Talvez ela tenha só deitado a arma na mesinha, ao alcance da mão, e apagado a luz.
 
-Em algum ponto desse caminho, a mentira deixou de ser mentira.
+O que se sabe é que a viagem foi longa. Semanas atravessando a Europa e depois o Atlântico, com passaportes falsos e o coração na boca. Semanas fingindo intimidade em público. Ela segurando o braço dele no convés. Ele aprendendo a olhar para ela como um marido olha. O balanço do navio. O calor que aumentava a cada grau mais perto do Equador.
 
-O biógrafo Fernando Morais conta que, quando os dois chegaram ao Brasil, em 1935, já não eram parceiros de missão. Eram um casal. Prestes, o homem que tinha comandado mais de mil soldados pelo sertão, estava apaixonado pela primeira vez na vida.
+Em algum ponto desse mar, a encenação deixou de ser encenação.
 
-Viviam escondidos no Rio de Janeiro, mudando de casa, usando nomes falsos. Olga cuidava da segurança dele e dormia com uma arma por perto.
+Fernando Morais conta que, quando desembarcaram no Brasil, em 1935, já não eram parceiros de missão. Eram amantes. O homem que tinha comandado soldados pelo sertão estava apaixonado pela primeira vez na vida, aos 37 anos, por uma mulher que dormia com um revólver perto do travesseiro.
 
-Em novembro de 1935, o levante comunista que Prestes ajudava a preparar estourou em Natal, Recife e no Rio. Fracassou em poucos dias. O governo de Getúlio Vargas reagiu com uma onda de prisões e torturas.
+No Rio, viviam escondidos. Mudavam de casa, trocavam de nome, falavam baixo. Cada carro que parava na rua podia ser a polícia. E talvez por isso cada noite tivesse gosto de última.
 
-Em março de 1936, a polícia encontrou o casal numa casa no subúrbio do Méier. Olga se colocou na frente de Prestes. Foi a última vez que ficaram juntos.
+Em novembro de 1935, o levante comunista que Prestes ajudava a preparar estourou em Natal, Recife e no Rio. Fracassou em poucos dias. O governo de Getúlio Vargas respondeu com prisões e torturas.
+
+Em março de 1936, a polícia cercou a casa do casal no subúrbio do Méier. Olga se jogou na frente de Prestes, com o corpo entre ele e as armas. Foi a última vez que se tocaram.
 
 Ela estava grávida.
 
-Olga era estrangeira, judia e comunista. O governo Vargas decidiu entregá-la à Alemanha de Hitler. A defesa pediu habeas corpus ao Supremo Tribunal Federal. O pedido foi negado. Em setembro de 1936, grávida de sete meses, ela foi embarcada num navio para Hamburgo, direto para as mãos da Gestapo.
+O que veio depois é um pesadelo que tem carimbo oficial. Olga era estrangeira, judia e comunista. O governo Vargas decidiu entregá-la à Alemanha de Hitler. A defesa pediu habeas corpus ao Supremo Tribunal Federal. Foi negado. Em setembro de 1936, grávida de sete meses, ela foi posta num navio para Hamburgo. Direto para as mãos da Gestapo.
 
-Em novembro de 1936, numa prisão de mulheres em Berlim, nasceu a filha dos dois. Olga deu a ela o nome de Anita Leocádia. Anita em homenagem a Anita Garibaldi. Leocádia em homenagem à mãe de Prestes.
+O mesmo mar da lua de mel. Agora no sentido contrário.
 
-E foi justamente dona Leocádia, já idosa, quem percorreu a Europa numa campanha internacional para salvar a neta. Em janeiro de 1938, com pouco mais de um ano, Anita foi entregue à avó. Olga ficou para trás.
+Em novembro de 1936, numa prisão de mulheres em Berlim, nasceu a filha dos dois. Olga a chamou de Anita Leocádia. Anita por Anita Garibaldi. Leocádia pela mãe de Prestes.
 
-Ela passou pelos campos de concentração de Lichtenburg e Ravensbrück. Em 1942, foi levada para Bernburg e assassinada numa câmara de gás. Tinha 34 anos.
+E foi dona Leocádia, já idosa, quem percorreu a Europa numa campanha internacional para salvar a neta. Em janeiro de 1938, com pouco mais de um ano, Anita foi entregue à avó. Olga ficou para trás, sozinha, com os braços vazios.
 
-Prestes, preso no Brasil, só soube da morte dela anos depois. Saiu da cadeia em 1945, com a anistia. Conheceu a filha já menina.
+Passou pelos campos de Lichtenburg e Ravensbrück. Em 1942, foi levada para Bernburg e assassinada numa câmara de gás. Tinha 34 anos.
 
-Antes de morrer, Olga escreveu uma carta de despedida para ele e para Anita. A carta sobreviveu à guerra e foi publicada. Fala de saudade, de amor e de coragem.
+Antes de morrer, escreveu uma carta de despedida para Prestes e para a filha. A carta sobreviveu à guerra e foi publicada. Fala de saudade, de amor, de coragem até o fim.
 
-Anita Leocádia Prestes cresceu, virou historiadora e passou boa parte da vida estudando os documentos que contam a história dos pais.
+Prestes, preso no Brasil, só soube da morte dela anos depois. Saiu da cadeia em 1945 e conheceu a filha já menina. Anita cresceu, virou historiadora e passou a vida lendo os arquivos da Gestapo que contam como a mãe morreu.
 
-Tudo começou com uma mentira combinada em Moscou: fingir ser marido e mulher.
+Tudo tinha começado com uma ordem em Moscou: finjam ser marido e mulher.
 
-Foi a única mentira dos dois que o tempo transformou em verdade.
+Foi a única mentira dos dois que virou verdade. E foi justamente a verdade que a matou.

@@ -37,8 +37,8 @@
     if (idade >= 18) return depois();
     var fundo = el("div", { "class": "modal-fundo idade", role: "dialog", "aria-modal": "true", "aria-labelledby": "idade-t" },
       '<div class="modal"><p class="selo">Somente maiores de 18 anos</p>' +
-      '<h2 id="idade-t">Antes de entrar, quantos anos você tem?</h2>' +
-      '<p>Este site traz histórias reais com terror, violência histórica e romance com sensualidade. O conteúdo é adulto.</p>' +
+      '<h2 id="idade-t">Antes de abrir esta porta, quantos anos você tem?</h2>' +
+      '<p>Aqui moram histórias que o Brasil tentou esquecer: terror, violência histórica, desejo e lendas que não se contam para crianças.</p>' +
       '<form novalidate><label for="idade-n">Sua idade</label>' +
       '<input id="idade-n" name="idade" type="number" inputmode="numeric" min="1" max="120" required placeholder="Ex.: 25">' +
       '<p class="erro" aria-live="polite"></p>' +
@@ -75,8 +75,8 @@
     var fundo = el("div", { "class": "modal-fundo", role: "dialog", "aria-modal": "true", "aria-labelledby": "clube-t" },
       '<div class="modal"><button class="fechar" aria-label="Fechar" type="button">×</button>' +
       '<p class="selo">Clube das Histórias Proibidas · grátis</p>' +
-      '<h2 id="clube-t">' + (motivo === "continuar" ? "Quer saber como termina?" : "Entre para o Clube") + '</h2>' +
-      '<p>Deixe seu e-mail ou WhatsApp e libere o final de <strong>todas</strong> as histórias do site. Você também recebe a história do dia e fica sabendo primeiro do nosso livro.</p>' +
+      '<h2 id="clube-t">' + (motivo === "continuar" ? "Você quer mesmo saber como termina?" : "Entre para o Clube") + '</h2>' +
+      '<p>Deixe seu e-mail ou WhatsApp e destranque o final de <strong>todas</strong> as histórias. Toda noite chega uma nova, e você fica sabendo primeiro do nosso livro proibido.</p>' +
       '<form novalidate autocomplete="on">' +
       '<label for="c-nome">Seu nome</label><input id="c-nome" name="nome" maxlength="60" autocomplete="given-name" placeholder="Como podemos te chamar?">' +
       '<label for="c-email">E-mail</label><input id="c-email" name="email" type="email" maxlength="120" autocomplete="email" placeholder="voce@email.com">' +
@@ -84,7 +84,7 @@
       '<div class="armadilha" aria-hidden="true"><label>Site</label><input name="site" tabindex="-1" autocomplete="off"></div>' +
       '<label class="aceite"><input type="checkbox" name="aceite"> Aceito receber histórias e ofertas por e-mail e/ou WhatsApp. Posso sair quando quiser. <a href="' + raiz() + 'privacidade-leitores.html" target="_blank">Privacidade</a></label>' +
       '<p class="erro" aria-live="polite"></p>' +
-      '<button class="botao" type="submit">' + (motivo === "continuar" ? "Liberar o resto da história" : "Entrar no Clube") + '</button></form></div>');
+      '<button class="botao" type="submit">' + (motivo === "continuar" ? "Destrancar o final" : "Entrar no Clube") + '</button></form></div>');
     document.body.appendChild(fundo);
     document.body.classList.add("travado");
     var f = fundo.querySelector("form");
@@ -177,8 +177,8 @@
     }
     bts.forEach(function (b) { b.addEventListener("click", function () { aplica(b.getAttribute("data-filtro")); }); });
     var h = location.hash.slice(1);
-    if (h === "terror" || h === "romance") aplica(h);
-    window.addEventListener("hashchange", function () { var t = location.hash.slice(1); if (t === "terror" || t === "romance") aplica(t); });
+    if (h === "terror" || h === "romance" || h === "lenda") aplica(h);
+    window.addEventListener("hashchange", function () { var t = location.hash.slice(1); if (t === "terror" || t === "romance" || t === "lenda") aplica(t); });
   }
 
   document.addEventListener("DOMContentLoaded", function () {

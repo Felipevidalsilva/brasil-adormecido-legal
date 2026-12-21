@@ -1,62 +1,72 @@
 ---
-titulo: A noite de Natal na Ilha das Cobras: o fim da Revolta da Chibata
+titulo: A cela de cal: o Natal em que o Almirante Negro ficou sozinho com os mortos
 tipo: terror
 publicar: 2027-01-03 12:00
-resumo: Em 1910, marinheiros negros enfrentaram a chibata e venceram. No Natal, dezoito deles foram trancados numa cela sem ar.
+resumo: Véspera de Natal de 1910. Dezoito marinheiros entram numa cela cavada na pedra. Alguém joga um pó branco no chão. Só dois saem vivos.
 fontes: Edmar Morel, "A Revolta da Chibata" (1959); Álvaro Pereira do Nascimento, "A ressaca da marujada" (2008); Lei 11.756/2008 (anistia póstuma).
 ---
-Rio de Janeiro, 24 de dezembro de 1910. Véspera de Natal.
+Rio de Janeiro, 24 de dezembro de 1910. Faltam poucas horas para a meia-noite.
 
-Na cidade, as famílias preparam a ceia. Na baía de Guanabara, a poucos minutos de barco do centro, fica a Ilha das Cobras, ocupada pela Marinha.
+Do outro lado da baía, a cidade acende velas. Há cheiro de rabanada nas cozinhas, sinos de igreja, crianças acordadas além da hora.
 
-Dentro dela, cavada na pedra, existe uma cela pequena, escura, quase sem ventilação.
+A poucos minutos de barco dali, na Ilha das Cobras, ninguém celebra nada.
 
-Naquela noite, dezoito marinheiros são empurrados para dentro dela.
+Dentro da ilha existe uma cela cavada na própria pedra. Não tem janela. O teto é baixo. A umidade escorre pelas paredes como suor.
 
-Entre eles está um homem que, um mês antes, era o nome mais temido do Brasil. Ele se chama João Cândido Felisberto. É negro, filho de ex-escravizados do Rio Grande do Sul, e os jornais o chamam de Almirante Negro.
+Dezoito marinheiros são empurrados para dentro.
 
-A porta é trancada.
+Um deles, um mês antes, fazia a capital da República tremer. É negro, filho de ex-escravizados, e os jornais o chamaram de Almirante Negro. Chama-se João Cândido Felisberto.
 
-O calor de dezembro no Rio já é sufocante ao ar livre. Lá dentro, sem janela, dezoito corpos dividem o mesmo ar.
+A porta de ferro se fecha. O som ecoa na rocha e não termina nunca.
 
-Do lado de fora, alguém decide que a cela precisa ser "desinfetada".
+Dezembro no Rio é calor de forno. Ali dentro, dezoito corpos começam a disputar o mesmo ar. Alguém tosse. Alguém reza baixinho.
 
-E começa a jogar sobre o chão um pó branco, seguido de água...
+Então, pela fresta, ouve-se uma voz do lado de fora dizendo que a cela precisa ser desinfetada.
+
+Um pó branco cai sobre o chão de pedra, fino como farinha.
+
+E, logo depois, vem o barulho de um balde de água sendo virado...
 
 ===CONTINUA===
 
-O pó era cal. Misturada com água, a cal reage, esquenta e solta vapores que queimam os olhos, a garganta e os pulmões.
+O pó era cal virgem.
 
-Os presos gritaram. Pediram água. Pediram socorro. A porta, segundo os relatos reunidos décadas depois, só foi aberta dias mais tarde.
+Quando a cal encontra a água, ela ferve sem fogo. Esquenta, borbulha, solta um vapor que queima os olhos, a garganta e os pulmões. Num espaço fechado, sem janela, aquilo vira uma névoa que não tem para onde ir.
 
-Dos dezoito homens, dezesseis estavam mortos. Sobreviveram apenas dois. Um deles era João Cândido.
+Os presos gritaram. Pediram água. Bateram na porta de ferro até as mãos sangrarem. Do lado de fora, a cidade cantava as missas do galo.
 
-Para entender por que esses homens estavam ali, é preciso voltar um mês.
+Segundo os relatos reunidos décadas depois, a porta só foi aberta dias mais tarde.
 
-Em 1910, a escravidão tinha acabado havia 22 anos. Mas dentro dos navios da Marinha brasileira, uma prática do tempo do cativeiro continuava viva: a chibata. Marinheiros, em sua maioria negros e pobres, ainda eram punidos com chicotadas diante da tripulação inteira.
+Lá dentro, dos dezoito homens, dezesseis estavam mortos. Dois respiravam. Um deles era João Cândido.
 
-Em novembro daquele ano, o marinheiro Marcelino Rodrigues Menezes foi açoitado a bordo do encouraçado Minas Gerais, o navio mais moderno da esquadra. Os relatos falam em 250 chibatadas. Ele desmaiou e o castigo continuou.
+Pense no que isso significa. Durante horas, talvez dias, ele ficou no escuro ouvindo os companheiros pararem de respirar um por um. Primeiro a tosse. Depois o chiado. Depois nada. E ele ali, vivo, deitado entre eles, sem saber se o próximo silêncio seria o seu.
 
-Na noite de 22 de novembro, os marinheiros se levantaram. Tomaram o Minas Gerais, o São Paulo e outros navios. O comandante do Minas Gerais foi morto no confronto. Os canhões mais poderosos da América do Sul ficaram apontados para a capital da República.
+Para entender como esses homens chegaram àquela pedra, é preciso voltar um mês.
 
-O líder era João Cândido. A exigência era simples: o fim da chibata e anistia para os revoltosos.
+Em 1910, a escravidão tinha acabado havia 22 anos. Mas nos navios da Marinha uma coisa do tempo do cativeiro continuava viva: a chibata. Marinheiros, em sua maioria negros e pobres, eram açoitados diante da tripulação inteira, ao som de tambor.
 
-Durante quatro dias, o Rio viveu com medo. O governo do marechal Hermes da Fonseca cedeu. O Congresso aprovou a anistia. Os marinheiros entregaram os navios.
+Em novembro, o marinheiro Marcelino Rodrigues Menezes foi chicoteado a bordo do encouraçado Minas Gerais, o navio mais moderno da esquadra. Os relatos falam em 250 chibatadas. Ele desmaiou. O castigo continuou.
 
-Foi aí que a armadilha se fechou.
+Na noite de 22 de novembro, os marinheiros se levantaram. Tomaram o Minas Gerais, o São Paulo e outros navios. O comandante do Minas Gerais morreu no confronto. Os canhões mais poderosos da América do Sul ficaram apontados para a capital.
 
-Logo depois, um decreto permitiu expulsar marinheiros considerados indisciplinados. Em dezembro, uma nova revolta, no Batalhão Naval da própria Ilha das Cobras, foi esmagada a tiros de canhão. O governo usou o episódio como pretexto. Os líderes de novembro, mesmo anistiados, foram presos.
+O líder era João Cândido. A exigência cabia numa frase: o fim da chibata e o perdão para quem se revoltou.
 
-E foi assim que, na véspera de Natal, chegaram à cela de pedra.
+Durante quatro dias, o Rio dormiu com medo. O governo do marechal Hermes da Fonseca cedeu. O Congresso aprovou a anistia. Os marinheiros devolveram os navios.
 
-Outros revoltosos foram embarcados no navio Satélite e mandados para a Amazônia, para trabalhar nos seringais e na construção de linhas telegráficas. Vários nunca chegaram. Há registros de fuzilamentos durante a viagem.
+Foi aí que a armadilha começou a se fechar, devagar, como a porta de uma cela.
 
-João Cândido saiu da cela vivo, mas não inteiro. Foi internado num hospital de alienados. Depois, julgado, foi absolvido em 1912. Mesmo assim, foi expulso da Marinha.
+Um decreto passou a permitir a expulsão de marinheiros considerados indisciplinados. Em dezembro, uma nova revolta no Batalhão Naval da própria Ilha das Cobras foi esmagada a tiros de canhão. O governo usou o episódio como pretexto. Os líderes de novembro, mesmo anistiados, foram presos.
 
-O homem que comandou a esquadra mais poderosa do continente passou o resto da vida descarregando peixe no cais da Praça XV. Morreu pobre, em 1969.
+E assim, na véspera de Natal, desceram para a pedra.
 
-Só em 2008 o Estado brasileiro concedeu a anistia póstuma a ele e aos outros revoltosos.
+Outros revoltosos foram embarcados no navio Satélite e mandados para a Amazônia, para os seringais e as linhas telegráficas. Há registros de fuzilamentos durante a viagem. Muitos nunca chegaram.
 
-A chibata, essa, nunca mais voltou aos navios.
+João Cândido saiu da cela vivo, mas não inteiro. Foi internado num hospital de alienados. Julgado, foi absolvido em 1912. Mesmo assim, foi expulso da Marinha.
 
-O preço foi pago numa cela de pedra, na noite em que o resto do Rio celebrava o Natal.
+O homem que comandou a esquadra mais poderosa do continente passou o resto da vida descarregando peixe no cais da Praça XV. Morreu pobre, em 1969. Só em 2008 o Estado brasileiro concedeu a anistia póstuma a ele e aos outros revoltosos.
+
+A chibata nunca mais voltou aos navios.
+
+Mas, se um dia você atravessar a baía numa noite de Natal, olhe para a Ilha das Cobras enquanto a cidade acende as velas.
+
+E tente não imaginar o som que vinha de dentro da pedra naquela noite: baixo, cansado, de alguém tentando respirar enquanto lá fora os sinos tocavam.

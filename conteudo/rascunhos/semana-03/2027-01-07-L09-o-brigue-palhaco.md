@@ -1,64 +1,72 @@
 ---
-titulo: O porão do Palhaço: a noite em que centenas de presos foram trancados num navio
+titulo: O porão do Palhaço: duzentos e cinquenta e seis desceram a escada, quatro subiram
 tipo: terror
 publicar: 2027-01-07 19:00
-resumo: Belém, 1823. A Independência mal tinha chegado ao Pará quando centenas de presos foram empurrados para o porão de um navio.
+resumo: Belém, 1823. Centenas de presos são empurrados para o porão de um navio chamado Palhaço. A escotilha se fecha. Ninguém vem abrir.
 video: L09
 video_titulo: As revoltas do período regencial para dormir
 fontes: Domingos Antônio Raiol, "Motins Políticos ou História dos Principais Acontecimentos Políticos da Província do Pará" (1865-1890); Magda Ricci, estudos sobre a Cabanagem.
 ---
-Belém do Pará, outubro de 1823.
+Belém do Pará, 20 de outubro de 1823. Noite.
 
-Faz pouco mais de dois meses que o Pará aderiu à Independência do Brasil. Mas, nas ruas da cidade, ninguém comemora.
+O ar é tão úmido que pesa. A maré da baía do Guajará bate devagar no casco dos navios. Mosquitos zumbem nos lampiões do porto.
 
-O poder está nas mãos de quem sempre esteve. A mesma elite portuguesa, os mesmos comerciantes ricos. Soldados, gente pobre, mestiços e negros que esperavam mudança começam a protestar. Há saques, tiros, prisões.
+Faz pouco mais de dois meses que o Pará aderiu à Independência do Brasil. Mas ninguém comemora nas ruas. O poder continua com quem sempre teve: a mesma elite portuguesa, os mesmos comerciantes ricos. Soldados, gente pobre, mestiços e negros que esperavam mudança foram para a rua. Houve saques, tiros, prisões.
 
-Para pôr ordem, o governo imperial mandou um oficial estrangeiro, um inglês a serviço da Marinha brasileira. Ele se chama John Pascoe Grenfell.
+Para pôr ordem, o governo imperial mandou um oficial inglês a serviço da Marinha brasileira. Chama-se John Pascoe Grenfell.
 
-A repressão é rápida. Centenas de homens são presos.
+Agora, uma fila de homens desce em direção ao cais, sob a mira de armas. Centenas deles. Suados, cansados, em silêncio.
 
-Na noite de 20 de outubro, eles são levados até o porto. Ali está ancorado um brigue, um navio pequeno de dois mastros. O nome oficial é São José Diligente. Mas todos o conhecem por um apelido: Palhaço.
+Ancorado ali está um brigue, um navio pequeno de dois mastros. O nome oficial é São José Diligente. Mas todo mundo em Belém o chama por um apelido que, depois daquela noite, ninguém vai conseguir dizer sem um arrepio.
 
-Os presos são empurrados escada abaixo, para o porão.
+Palhaço.
 
-São mais de duzentos. O espaço é para muito menos.
+Os presos são empurrados escada abaixo, para o porão. São mais de duzentos. O espaço mal cabe uma fração disso.
 
-E então a escotilha se fecha sobre a cabeça deles...
+Os últimos ainda estão nos degraus quando, lá em cima, alguém segura a tampa pesada da escotilha...
 
 ===CONTINUA===
 
-O porão de um brigue não tem janela. Não tem ar. Em outubro, em Belém, o calor é úmido e pesado mesmo do lado de fora.
+E fecha.
 
-Lá dentro, centenas de homens espremidos, uns em cima dos outros, começaram a sufocar. Gritaram por água. Gritaram por ar. Bateram nas tábuas.
+O porão de um brigue não tem janela. Não tem corrente de ar. Tem madeira, cheiro de sal velho e um teto baixo sobre a cabeça. Em outubro, em Belém, o calor é de estufa mesmo do lado de fora.
+
+Lá dentro, centenas de homens espremidos começaram a respirar o ar uns dos outros. Em poucos minutos, ele acabou.
+
+Gritaram por água. Gritaram por ar. Bateram nas tábuas com os punhos até não ter mais força.
 
 Segundo os relatos reunidos pelo historiador Domingos Antônio Raiol, a resposta dos guardas foi a pior possível. Em vez de abrir, dispararam para dentro do porão. Há relatos de que jogaram cal. E a escotilha continuou fechada.
 
-Quando finalmente foi aberta, na manhã seguinte, o silêncio respondeu.
+Imagine o som que a cidade ouviu naquela noite. Primeiro os gritos. Depois os tiros. Depois, aos poucos, um coro cada vez mais fraco. E, por fim, só a maré batendo no casco.
+
+Quando a escotilha foi aberta, na manhã seguinte, o silêncio respondeu.
 
 A versão mais citada fala em 256 presos levados para o porão. E em apenas quatro sobreviventes.
 
-Os corpos foram retirados e enterrados às pressas. Muitos nunca tiveram nome registrado.
+Os corpos foram retirados e enterrados às pressas. A maioria sem nome registrado.
 
-O governo tentou tratar o caso como um acidente lamentável, consequência da desordem. Mas Belém sabia o que tinha acontecido. As famílias sabiam. A cidade inteira tinha visto aqueles homens descendo para o porto.
+O governo tentou tratar o caso como um acidente lamentável. Mas Belém sabia. As famílias sabiam. A cidade inteira tinha visto aqueles homens descendo para o porto na noite anterior.
 
-E aqui está o que transforma essa tragédia em algo ainda maior.
+E aqui a tragédia vira algo maior.
 
-Para a população pobre do Pará, a tragédia do Palhaço virou símbolo. Símbolo de uma Independência que trocou a bandeira, mas não trocou quem mandava. Símbolo do desprezo das autoridades pela vida dos tapuios, dos negros, dos mestiços, dos soldados sem patente.
+Para a gente pobre do Pará, o Palhaço virou símbolo. Uma Independência que trocou a bandeira, mas não trocou quem mandava. O desprezo das autoridades pela vida dos tapuios, dos negros, dos mestiços, dos soldados sem patente.
 
-Essa ferida não fechou.
+Essa ferida não fechou. Ficou infeccionando por mais de dez anos, nas vilas, nos rios, nas beiras de igarapé.
 
-Ao longo dos anos seguintes, o ressentimento cresceu nas vilas, nos rios, nas beiras de igarapé. E em janeiro de 1835, já no período regencial, explodiu na maior revolta popular da história do Brasil: a Cabanagem.
+Em janeiro de 1835, já no período regencial, ela estourou na maior revolta popular da história do Brasil: a Cabanagem.
 
-Os cabanos tomaram Belém. Mataram o presidente da província. Governaram a capital por meses. A reação do governo foi brutal, e a guerra se arrastou por anos pela Amazônia. Os historiadores estimam que dezenas de milhares de pessoas morreram, uma parte enorme da população do Pará naquela época.
+Os cabanos tomaram Belém. Mataram o presidente da província. Governaram a capital por meses. A reação do governo foi brutal, e a guerra se arrastou por anos pela Amazônia. Os historiadores estimam que dezenas de milhares de pessoas morreram, uma parte enorme da população do Pará.
 
-Nem tudo isso nasceu dentro de um porão, é claro. A Cabanagem teve muitas causas. Mas, quando se conta a história da revolta, o Palhaço aparece quase sempre no começo.
+Nem tudo nasceu dentro de um porão, é claro. A Cabanagem teve muitas causas. Mas, quando se conta a história da revolta, o Palhaço aparece quase sempre no começo.
 
-Grenfell seguiu carreira. Anos depois, chegou a almirante e serviu como cônsul do Brasil na Inglaterra.
+Grenfell seguiu carreira. Chegou a almirante e serviu como cônsul do Brasil na Inglaterra.
 
-Hoje, quase não há marca do Palhaço na paisagem de Belém. O navio não existe mais. O porto mudou. Mas a história continua sendo contada nas escolas do Pará, porque há noites que uma cidade não consegue esquecer.
+Hoje quase não há marca do Palhaço em Belém. O navio não existe mais. O porto mudou. Mas a história ainda é contada nas escolas do Pará, porque há noites que uma cidade não consegue esquecer.
 
-Duzentos e cinquenta e seis homens desceram uma escada.
+Se você estiver um dia no cais, de noite, com o ar parado e a maré batendo devagar nos cascos, preste atenção na madeira dos barcos.
 
-Quatro subiram de volta.
+Duzentos e cinquenta e seis homens desceram uma escada. Quatro subiram de volta.
+
+Os outros nunca saíram daquele escuro.
 
 Essa história é um dos capítulos do nosso vídeo longo sobre as revoltas do período regencial, da Cabanagem à Farroupilha. Coloque o fone, apague a luz e deixe a narração te levar até o Brasil sem imperador.

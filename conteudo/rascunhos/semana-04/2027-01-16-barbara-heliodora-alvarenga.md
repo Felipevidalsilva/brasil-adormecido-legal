@@ -1,50 +1,76 @@
 ---
-titulo: Bárbara bela, do Norte estrela: o amor que a Inconfidência separou
+titulo: Bárbara bela, do Norte estrela: a mulher que esperou um fantasma por trinta anos
 tipo: romance
 publicar: 2027-01-16 12:00
-resumo: Ele era poeta e juiz. Ela, a moça mais disputada de São João del-Rei. A conspiração de 1789 os separou para sempre.
+resumo: Ele escreveu versos para seduzi-la. Ela cedeu antes do altar. Depois veio a Inconfidência, a África, e uma casa cheia de vozes.
 fontes: "Autos de Devassa da Inconfidência Mineira" (Câmara dos Deputados e Imprensa Oficial de Minas Gerais); Kenneth Maxwell, "A devassa da devassa" (1977); Manuel Rodrigues Lapa (org.), "Vida e obra de Alvarenga Peixoto" (1960).
 ---
-São João del-Rei, Minas Gerais, anos de 1770.
+São João del-Rei, Minas Gerais, fim dos anos de 1770.
 
-A vila vive do ouro e dos rumores. Nas missas de domingo, as famílias ricas desfilam com rendas e joias, e as moças casadoiras são observadas de longe.
+A vila vive do ouro e dos rumores. Os sinos das igrejas marcam as horas, e entre uma badalada e outra, tudo se sabe.
 
-Uma delas se chama Bárbara Heliodora Guilhermina da Silveira. É filha de uma família importante da região, bonita, culta para uma mulher daquele tempo, e tem um olhar que não abaixa diante de ninguém.
+Na missa de domingo, as famílias ricas desfilam rendas e joias. As moças casadoiras são observadas de longe, como mercadoria fina.
 
-Quem a observa é o novo ouvidor da comarca do Rio das Mortes, o juiz da região. Ele se chama Inácio José de Alvarenga Peixoto. Estudou em Coimbra, é rico, ambicioso e escreve poemas.
+Uma delas não abaixa os olhos.
 
-Alvarenga começa a escrever para ela. Versos curtos, que circulam de mão em mão, e que chamam a moça de estrela.
+Bárbara Heliodora Guilhermina da Silveira. Já é uma mulher feita, perto dos vinte anos. Filha de família importante, bonita, culta para o seu tempo. Tem o cabelo preso com cuidado e um olhar que atravessa a nave da igreja sem pedir licença.
 
-Os dois se aproximam mais do que a vila acha decente. Nasce uma filha antes do casamento, e o falatório corre pelas ruas de pedra.
+Quem recebe esse olhar é o ouvidor da comarca do Rio das Mortes, o juiz da região. Inácio José de Alvarenga Peixoto. Estudou em Coimbra, é rico, ambicioso. E escreve poemas.
 
-Eles se casam. E por alguns anos, parecem ter tudo.
+Ele começa a escrever para ela.
 
-Até que Alvarenga começa a frequentar umas reuniões secretas em Vila Rica...
+Versos curtos, que passam de mão em mão, dobrados em papel fino. Que a chamam de estrela. Que dizem o que um homem não pode dizer em voz alta a uma moça solteira.
+
+Ela lê à noite, no quarto, à luz de vela. E responde.
+
+Os encontros começam. Primeiro na sala, com a família por perto. Depois, longe da família.
+
+A vila começa a falar. E logo tem um motivo de verdade para isso...
 
 ===CONTINUA===
 
-Eram os encontros da conspiração que a história chamaria de Inconfidência Mineira. Poetas, padres, militares e homens ricos de Minas discutiam como se separar de Portugal. Entre eles estavam Tomás Antônio Gonzaga, Cláudio Manuel da Costa e um alferes chamado Joaquim José da Silva Xavier, o Tiradentes.
+Nasceu uma filha antes do casamento. Maria Ifigênia. O falatório correu pelas ruas de pedra de São João del-Rei como água de enxurrada.
 
-Alvarenga Peixoto era um dos mais importantes. Os autos da devassa registram que se discutiu até a bandeira do novo país, e que a ideia do lema em latim, "Libertas quae sera tamen", foi atribuída a ele.
+Pense no que aquilo significava em Minas no século 18. Uma moça de família, um juiz da Coroa, uma criança sem altar. As janelas se fechando quando Bárbara passava. Os cochichos na porta da igreja.
 
-Em 1789, a conspiração foi denunciada. Os inconfidentes foram presos um a um. Alvarenga foi levado para a prisão no Rio de Janeiro e passou quase três anos encarcerado, interrogado, esperando a sentença.
+E ela, de cabeça erguida.
 
-Bárbara ficou sozinha com os filhos, os bens ameaçados de confisco e a vergonha pública de ser a mulher de um traidor da Coroa.
+Eles se casaram. E, por alguns anos, pareciam ter tudo. Terras, lavras, escravizados, prestígio, filhos. Ele continuava escrevendo para ela. O mais famoso desses poemas começa assim: "Bárbara bela, do Norte estrela, que o meu destino sabes guiar".
+
+Um homem que via na mulher a sua bússola. A estrela que ele seguia de olhos fechados.
+
+Até que Alvarenga começou a frequentar umas reuniões em Vila Rica.
+
+Eram os encontros da conspiração que a história chamaria de Inconfidência Mineira. Poetas, padres, militares e homens ricos discutiam, a portas fechadas, como separar Minas de Portugal. Entre eles, Tomás Antônio Gonzaga, Cláudio Manuel da Costa e um alferes chamado Joaquim José da Silva Xavier, o Tiradentes.
+
+Alvarenga era um dos mais importantes. Os autos da devassa registram que se discutiu até a bandeira do novo país, e que a ideia do lema em latim, "Libertas quae sera tamen", foi atribuída a ele.
+
+Em 1789, a conspiração foi denunciada. Os inconfidentes caíram um a um. Alvarenga foi levado preso para o Rio de Janeiro e passou quase três anos encarcerado, interrogado, esperando a sentença.
+
+Bárbara ficou sozinha. Com os filhos, os bens ameaçados de confisco e a vergonha de ser a mulher de um traidor da Coroa.
 
 Em 1792, saiu a sentença. Alvarenga e vários companheiros foram condenados à morte. Logo depois, foi lida uma carta da rainha de Portugal que trocava a pena de quase todos pelo degredo na África. Só Tiradentes foi executado.
 
-Alvarenga foi mandado para Angola. Não houve despedida. Ele embarcou para o outro lado do oceano sem voltar a Minas, sem ver Bárbara, sem ver os filhos.
+Alvarenga foi mandado para Angola. Não houve despedida. Ele atravessou o oceano sem voltar a Minas, sem ver Bárbara, sem ver os filhos.
 
-Morreu no interior de Angola, em Ambaca, poucos meses depois de chegar, provavelmente de febre.
+Morreu no interior de Angola, em Ambaca, pouco tempo depois de chegar, provavelmente de febre.
 
-Os versos que ele escreveu para Bárbara sobreviveram a ele. O mais famoso começa assim: "Bárbara bela, do Norte estrela, que o meu destino sabes guiar". É um poema de amor e de devoção, escrito por um homem que via na mulher a sua bússola. Depois da prisão, as palavras ganharam outro peso. A estrela continuou no céu de Minas. O homem que se guiava por ela foi parar no meio da África.
+A notícia, naquele tempo, levava meses para cruzar o oceano. Durante algum tempo, Bárbara foi esposa de um homem que já não existia.
 
-Bárbara lutou na Justiça para salvar parte dos bens da família do confisco, e conseguiu manter uma parte deles. Tentou criar os filhos no meio da desgraça.
+E é aqui que a história vira sombra.
 
-Mas a tragédia não tinha acabado. A filha mais velha do casal, Maria Ifigênia, morreu ainda jovem.
+Bárbara lutou na Justiça e conseguiu salvar parte dos bens. Tentou criar os filhos no meio da desgraça. Mas Maria Ifigênia, a filha nascida daquele amor proibido, morreu ainda jovem.
 
-Sobre os últimos anos de Bárbara, a história se mistura com a lenda. A tradição mineira conta que ela enlouqueceu de dor e passou a vagar pela casa conversando com o marido ausente. Outros dizem que ela, ao contrário, foi a mais firme dos inconfidentes, e que teria impedido Alvarenga de trair os companheiros. Nenhuma das duas versões tem prova segura.
+Sobre os anos seguintes, a história se mistura com a lenda. A tradição mineira conta que Bárbara enlouqueceu de dor. Que vagava pela casa à noite, de vela na mão, conversando com o marido ausente. Que respondia a uma voz que só ela ouvia.
 
-O que se sabe é que ela morreu em 1819, em Minas, trinta anos depois da prisão do marido.
+Outros dizem o contrário: que ela foi a mais firme dos inconfidentes, e que teria impedido Alvarenga de trair os companheiros. Nenhuma das duas versões tem prova segura.
 
-Hoje Bárbara Heliodora é lembrada como a heroína da Inconfidência, a mulher do poeta. Mas, para Alvarenga, ela foi outra coisa. Foi a estrela que ele perdeu de vista no meio do mar, e que continuou brilhando sozinha sobre São João del-Rei, por trinta anos, para um homem que nunca mais voltou.
+O que se sabe é que ela morreu em 1819, em Minas. Trinta anos depois da prisão do marido.
+
+Trinta anos.
+
+Se a tradição estiver certa, foram trinta anos de uma mulher acordada no escuro, falando baixinho com um homem enterrado do outro lado do mar.
+
+Ele a chamava de estrela. Dizia que ela guiava o seu destino.
+
+Talvez, no fim, tenha sido ela quem passou a vida inteira olhando para o céu de São João del-Rei, esperando que ele achasse o caminho de volta.

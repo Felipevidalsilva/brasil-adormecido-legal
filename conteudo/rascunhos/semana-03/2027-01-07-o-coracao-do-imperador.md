@@ -1,52 +1,60 @@
 ---
-titulo: O coração no vidro: onde está o coração de Dom Pedro I
+titulo: O coração no vidro: o órgão de Dom Pedro I que ainda espera atrás de uma grade trancada
 tipo: terror
 publicar: 2027-01-07 12:00
-resumo: O corpo do primeiro imperador do Brasil está em São Paulo. O coração ficou em Portugal, boiando num vidro, atrás de uma grade trancada.
+resumo: O corpo do primeiro imperador do Brasil está em São Paulo. O coração ficou em Portugal, boiando num vidro, no escuro, atrás de uma grade trancada.
 fontes: Testamento de D. Pedro IV de Portugal (1834); registros da Irmandade da Lapa, Porto; cobertura da vinda do coração ao Brasil no Bicentenário da Independência (agosto e setembro de 2022).
 ---
 Palácio de Queluz, perto de Lisboa, setembro de 1834.
 
-No mesmo quarto em que nasceu, 35 anos antes, um homem está morrendo. Tosse sangue. Respira com dificuldade. A tuberculose venceu.
+As cortinas estão fechadas. O quarto cheira a vela queimada e a doença. É o mesmo quarto em que um menino nasceu, 35 anos antes.
 
-Ele foi o homem que gritou a Independência do Brasil. Foi imperador no Rio de Janeiro. Depois abdicou, atravessou o oceano e lutou uma guerra contra o próprio irmão para devolver à filha o trono de Portugal. Venceu. E agora, aos 35 anos, não tem mais forças para levantar da cama.
+Agora esse menino está morrendo ali.
+
+Ele tosse sangue. O peito chia a cada respiração. A tuberculose venceu.
+
+Foi ele quem gritou a Independência do Brasil. Foi imperador no Rio de Janeiro, amou demais, brigou demais. Depois abdicou, cruzou o oceano e fez guerra contra o próprio irmão para devolver à filha o trono de Portugal. Venceu. E não tem mais força para levantar a cabeça do travesseiro.
 
 Dom Pedro, primeiro imperador do Brasil, quarto rei de Portugal com esse nome, morre em 24 de setembro de 1834.
 
-Mas antes, ele deixou um pedido escrito.
+Mas, antes de fechar os olhos, deixou por escrito um último desejo.
 
-Um pedido estranho, que os médicos precisam cumprir com as próprias mãos.
+Um desejo que os médicos vão ter de cumprir com as próprias mãos, sob a luz trêmula das velas.
 
-Depois da morte, o corpo é preparado. O peito do imperador é aberto.
+A lâmina encosta na pele do peito imperial.
 
-E alguém retira, com cuidado, o órgão que ele mandou entregar a uma cidade inteira...
+As costelas se afastam com um estalo seco.
+
+E alguém enfia as mãos lá dentro para tirar, inteiro, o órgão que ele prometeu a uma cidade...
 
 ===CONTINUA===
 
-Dom Pedro deixou o coração para a cidade do Porto.
+O coração de Dom Pedro foi deixado para a cidade do Porto.
 
-Não foi capricho. Entre 1832 e 1833, durante a guerra civil portuguesa, ele e suas tropas ficaram cercados no Porto por mais de um ano pelas forças do irmão, Dom Miguel. A cidade passou fome, sofreu bombardeios e epidemias, e não se rendeu. Pedro nunca esqueceu. Quis que uma parte dele ficasse para sempre com os portuenses.
+Não foi capricho. Entre 1832 e 1833, durante a guerra civil portuguesa, ele e suas tropas ficaram cercados no Porto por mais de um ano pelas forças do irmão, Dom Miguel. A cidade passou fome, sofreu bombardeios e epidemias. E não se rendeu. Pedro nunca esqueceu. Quis que a parte mais íntima dele ficasse para sempre com os portuenses.
 
 O coração foi levado para a Igreja da Lapa, no Porto. E está lá até hoje.
 
-Ele fica dentro de um recipiente de vidro, mergulhado em líquido conservante. O vidro fica dentro de uma urna, guardada num mausoléu na parede da capela-mor, atrás de uma grade. A grade é trancada com várias fechaduras, e as chaves ficam com pessoas diferentes. Ninguém abre aquele cofre sozinho.
+Ele repousa dentro de um recipiente de vidro, mergulhado em líquido conservante. O vidro fica dentro de uma urna. A urna fica num mausoléu, na parede da capela-mor, atrás de uma grade. A grade é trancada com várias fechaduras, e as chaves ficam com pessoas diferentes. Ninguém abre aquele lugar sozinho.
 
-Durante quase dois séculos, o coração quase nunca saiu dali.
+Pense no que existe ali, agora, enquanto você lê. No escuro absoluto de uma parede de igreja, um coração humano suspenso num líquido, há quase dois séculos. O coração que bateu acelerado no Ipiranga. Que bateu por amantes. Que parou num quarto de Queluz. Imóvel. Esperando.
 
-Enquanto isso, o resto do corpo fez outra viagem. Em 1972, no aniversário de 150 anos da Independência, os restos mortais de Dom Pedro I foram trazidos para o Brasil e depositados na cripta do Monumento à Independência, no Ipiranga, em São Paulo. A poucos metros de onde, segundo a tradição, ele gritou "Independência ou morte".
+Durante quase duzentos anos, ele quase nunca saiu dali.
 
-O corpo no Brasil. O coração em Portugal. Um imperador dividido entre os dois países, literalmente.
+Enquanto isso, o resto do corpo fez outra viagem. Em 1972, nos 150 anos da Independência, os restos mortais de Dom Pedro I foram trazidos para o Brasil e depositados na cripta do Monumento à Independência, no Ipiranga, em São Paulo. A poucos metros de onde, segundo a tradição, ele gritou "Independência ou morte".
 
-Em 2022, no Bicentenário da Independência, aconteceu algo que parecia impossível. A Câmara do Porto aceitou emprestar o coração ao Brasil.
+O corpo de um lado do oceano. O coração do outro. Um homem partido ao meio, literalmente, entre dois países.
 
-A urna atravessou o Atlântico num avião da Força Aérea. Em Brasília, foi recebida com honras de chefe de Estado, com banda militar e salva de tiros. Um coração de 188 anos foi tratado como um presidente em visita oficial.
+Em 2022, no Bicentenário da Independência, aconteceu o que parecia impossível. A Câmara do Porto aceitou emprestar o coração ao Brasil.
 
-Durante alguns dias, ficou exposto no Palácio do Itamaraty. Muita gente fez fila para ver. Outros acharam tudo muito estranho, quase mórbido. Houve quem dissesse que era a primeira vez que o imperador voltava para casa. Houve quem dissesse que seria melhor deixá-lo em paz.
+As chaves giraram. A grade se abriu. A urna atravessou o Atlântico num avião da Força Aérea. Em Brasília, foi recebida com honras de chefe de Estado: banda militar e salva de tiros. Um coração de 188 anos tratado como presidente em visita oficial.
 
-Depois das comemorações de 7 de setembro, o coração voltou para o Porto. Para o vidro, a urna, a grade e as chaves.
+Durante alguns dias, ficou exposto no Palácio do Itamaraty. Muita gente fez fila para ver. Outros acharam tudo mórbido demais. Houve quem dissesse que, enfim, o imperador voltava para casa. Houve quem dissesse que era melhor deixar os mortos em paz.
 
-Quem visita a Igreja da Lapa não vê o coração. Vê apenas o mausoléu, a grade, a placa. Mas sabe que ele está ali, a poucos passos, flutuando no escuro há quase dois séculos.
+Depois do 7 de setembro, o coração voltou para o Porto. Para o vidro, a urna, a grade e as chaves.
 
-Dom Pedro escolheu onde deixaria o coração.
+Quem visita a Igreja da Lapa não vê o coração. Vê o mausoléu, a grade, a placa. Mas sabe que ele está ali, a poucos passos, no escuro.
 
-Só não podia imaginar que, duzentos anos depois, ainda haveria gente atravessando o oceano para olhar para ele.
+E é difícil não pensar numa coisa enquanto se olha para aquela parede fria.
+
+Um coração foi feito para bater. Esse, há quase dois séculos, está só esperando. E ninguém sabe dizer exatamente pelo quê.

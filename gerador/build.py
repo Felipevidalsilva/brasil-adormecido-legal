@@ -38,7 +38,7 @@ VIDEOS_JSON = RAIZ / "dados" / "videos.json"
 SEP = "===CONTINUA==="
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
-TIPOS = {"terror": "Terror", "romance": "Romance", "video": "Do canal"}
+TIPOS = {"terror": "Terror", "romance": "Romance proibido", "lenda": "Lenda", "video": "Do canal"}
 
 esc = html.escape
 # Segurança: o navegador só roda scripts do próprio site e só conversa com a planilha do Google.
@@ -195,7 +195,7 @@ def pagina(titulo, corpo, descricao, caminho, raiz="", og_tipo="website", extra_
 <link rel="icon" href="{raiz}assets/icone.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{nome}" href="{raiz}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{raiz}assets/estilo.css">
 {extra_head}
 <script src="{raiz}assets/config.js"></script>
@@ -203,14 +203,14 @@ def pagina(titulo, corpo, descricao, caminho, raiz="", og_tipo="website", extra_
 <body>
 <header class="topo"><div class="faixa">
 <a class="marca" href="{raiz}index.html"><span class="marca-nome">{nome}</span><span class="marca-ass">{esc(CFG['assinatura'])}</span></a>
-<nav><a href="{raiz}index.html#terror">Terror</a><a href="{raiz}index.html#romance">Romance</a><a href="{raiz}sobre.html">Sobre</a><a class="botao-mini" href="#" data-abre-clube>Entrar no Clube</a></nav>
+<nav><a href="{raiz}index.html#terror">Terror</a><a href="{raiz}index.html#romance">Romance proibido</a><a href="{raiz}index.html#lenda">Lendas</a><a href="{raiz}sobre.html">Sobre</a><a class="botao-mini" href="#" data-abre-clube>Entrar no Clube</a></nav>
 </div></header>
 <main>
 {corpo}
 </main>
 <footer class="rodape"><div class="faixa">
 <p class="rodape-marca">{nome}</p>
-<p>Histórias reais da história do Brasil, contadas com clima de terror e romance. Conteúdo para maiores de 18 anos.</p>
+<p>Fatos reais e lendas do Brasil, contados no escuro. Conteúdo para maiores de 18 anos.</p>
 <p class="rodape-links">{redes}<a href="{raiz}sobre.html">Sobre</a><a href="{raiz}privacidade-leitores.html">Privacidade dos leitores</a><a href="{raiz}termos.html">Termos</a><a href="{raiz}feed.xml">RSS</a></p>
 <p class="pequeno">© {dt.date.today().year} Brasil Adormecido. Você pode sair da lista a qualquer momento.</p>
 </div></footer>
@@ -220,10 +220,18 @@ def pagina(titulo, corpo, descricao, caminho, raiz="", og_tipo="website", extra_
 """
 
 
+EMBLEMAS = {
+    "terror": '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8c-20 0-34 14-34 33 0 12 6 20 12 25v14h10v-8h6v8h12v-8h6v8h10V66c6-5 12-13 12-25 0-19-14-33-34-33z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="36" cy="44" r="8" fill="currentColor"/><circle cx="64" cy="44" r="8" fill="currentColor"/><path d="M50 52l-5 10h10z" fill="currentColor"/></svg>',
+    "romance": '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 30c-6-10-22-10-22 4 0 12 22 24 22 24s22-12 22-24c0-14-16-14-22-4z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 58v34M50 72l-10-6M50 80l10-6M43 88l-3 3M57 66l3-3" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M50 40c-3-3-8-3-8 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>',
+    "lenda": '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62 14a34 34 0 1 0 24 52A28 28 0 0 1 62 14z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 80c10-6 20-6 30 0s20 6 30 0" stroke="currentColor" stroke-width="2.5" fill="none"/><circle cx="30" cy="30" r="1.8" fill="currentColor"/><circle cx="42" cy="18" r="1.2" fill="currentColor"/></svg>',
+    "video": '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M42 36l24 14-24 14z" fill="currentColor"/></svg>',
+}
+
+
 def cartao(h, raiz=""):
     tipo = h["tipo"]
     return f"""<a class="cartao tipo-{tipo}" href="{raiz}historia/{h['slug']}.html" data-tipo="{tipo}">
-<div class="cartao-capa"><span class="selo">{TIPOS.get(tipo, tipo)}</span><span class="cartao-ano">{esc(h['titulo'][:1])}</span></div>
+<div class="cartao-capa"><span class="selo">{TIPOS.get(tipo, tipo)}</span><span class="emblema">{EMBLEMAS.get(tipo, "")}</span><span class="nevoa"></span></div>
 <div class="cartao-corpo"><h3>{esc(h['titulo'])}</h3><p>{esc(h['resumo'])}</p>
 <div class="cartao-rodape"><span>{data_br(h['quando'])} · {minutos(h)} min</span><span class="nota" data-nota="{h['slug']}"></span></div></div></a>"""
 
@@ -247,7 +255,7 @@ def pagina_historia(h, todas):
     fontes = f'<p class="fontes"><strong>Fontes:</strong> {esc(h["fontes"])}</p>' if h.get("fontes") else ""
     compartilhar = "https://wa.me/?text=" + urllib.request.quote(f"{h['titulo']} {url('historia/' + h['slug'] + '.html')}")
     corpo = f"""<article class="historia tipo-{h['tipo']}" data-slug="{h['slug']}">
-<header class="historia-topo faixa-estreita">
+<header class="historia-topo faixa-estreita"><span class="emblema-grande tipo-{h['tipo']}">{EMBLEMAS.get(h['tipo'], "")}</span>
 <span class="selo">{TIPOS.get(h['tipo'], h['tipo'])}</span>
 <h1>{esc(h['titulo'])}</h1>
 <p class="linha-fina">{esc(h['resumo'])}</p>
@@ -257,9 +265,9 @@ def pagina_historia(h, todas):
 {paragrafos(h['gancho'])}
 <div class="portao" id="portao">
 <div class="portao-sombra"></div>
-<p class="portao-chamada">A história continua...</p>
+<p class="portao-chamada">O resto desta história está trancado.</p>
 <button class="botao" data-continuar>Continuar lendo</button>
-<p class="pequeno">Grátis. Só pedimos seu e-mail ou WhatsApp, uma vez, para liberar todas as histórias.</p>
+<p class="pequeno">Grátis. Deixe seu e-mail ou WhatsApp uma única vez e todos os finais se abrem para você.</p>
 </div>
 <div class="continuacao" id="continuacao" data-resto="{resto64}" hidden></div>
 </div>
@@ -292,21 +300,21 @@ def pagina_inicial(hs, ultimo_video):
 <a class="botao-contorno" href="https://www.youtube.com/watch?v={esc(ultimo_video['id'])}" target="_blank" rel="noopener">Ver no YouTube</a></div>
 {youtube_embed(ultimo_video['id'])}</section>"""
     filtros = "".join(f'<button data-filtro="{k}"{" class=ativo" if k == "todas" else ""}>{v}</button>'
-                      for k, v in [("todas", "Todas"), ("terror", "Terror"), ("romance", "Romance"), ("video", "Do canal")]
+                      for k, v in [("todas", "Todas"), ("terror", "Terror"), ("romance", "Romance proibido"), ("lenda", "Lendas"), ("video", "Do canal")]
                       if k == "todas" or any(h["tipo"] == k for h in hs))
-    corpo = f"""<section class="capa"><div class="faixa capa-grade">
-<div><p class="sobretitulo">Uma história nova todos os dias</p>
-<h1>O Brasil tem histórias que não cabem nos livros da escola.</h1>
-<p class="capa-txt">{esc(CFG['slogan'])} Amores proibidos, cartas secretas, mortes que ninguém explicou. Tudo aconteceu de verdade, e tudo tem fonte.</p>
-<p><a class="botao" href="historia/{destaque['slug']}.html">Ler a história de hoje</a> <a class="botao-contorno" href="#" data-abre-clube>Entrar no Clube (grátis)</a></p></div>
+    corpo = f"""<section class="capa"><div class="vela" aria-hidden="true"></div><div class="faixa capa-grade">
+<div><p class="sobretitulo">Uma história nova toda noite · 18+</p>
+<h1>Algumas histórias o Brasil preferiu enterrar.</h1>
+<p class="capa-txt">Amantes de imperadores. Cartas que a Inquisição leu em voz alta. Cabeças expostas em escadarias. Mulheres que viraram lenda à beira do rio. Fatos reais e lendas do nosso folclore, contados do jeito que não se conta na escola.</p>
+<p><a class="botao" href="historia/{destaque['slug']}.html">Ler a história desta noite</a> <a class="botao-contorno" href="#" data-abre-clube>Entrar no Clube (grátis)</a></p></div>
 <a class="destaque tipo-{destaque['tipo']}" href="historia/{destaque['slug']}.html"><span class="selo">{TIPOS.get(destaque['tipo'])} · hoje</span>
 <h2>{esc(destaque['titulo'])}</h2><p>{esc(destaque['resumo'])}</p><span class="ler">Começar a ler →</span></a>
 </div></section>
-<section class="faixa lista" id="historias"><div class="lista-topo"><h2>Todas as histórias</h2><div class="filtros" id="terror"><span id="romance"></span>{filtros}</div></div>
+<section class="faixa lista" id="historias"><div class="lista-topo"><h2>O arquivo proibido</h2><div class="filtros" id="terror"><span id="romance"></span><span id="lenda"></span>{filtros}</div></div>
 <div class="grade" id="grade">{''.join(cartao(h) for h in hs)}</div></section>
 {video}
 <section class="faixa clube"><div><span class="selo">Clube das Histórias Proibidas</span>
-<h2>Receba a história do dia antes de todo mundo</h2>
+<h2>Entre no Clube. Se tiver coragem.</h2>
 <p>Entre com seu e-mail ou WhatsApp e libere o final de todas as histórias do site. {esc(CFG['produto_em_breve'])}</p></div>
 <button class="botao" data-abre-clube>Quero entrar</button></section>"""
     return pagina(f"{CFG['nome']} | Terror e romance reais da história do Brasil", corpo, CFG["slogan"], "index.html")
@@ -350,8 +358,8 @@ def main():
     agora = dt.datetime.now(TZ)
     if "--previa" in sys.argv:  # mostra tudo, inclusive agendadas e rascunhos (só para conferir, não publicar)
         agora = dt.datetime(2100, 1, 1, tzinfo=TZ)
-    padrao = "**/*.md" if "--previa" in sys.argv else "historias/*.md"
-    todas = [le_historia(p) for p in sorted((RAIZ / "conteudo").glob(padrao))]
+    pastas = ["historias/*.md"] + (["rascunhos/*/*.md"] if "--previa" in sys.argv else [])
+    todas = [le_historia(p) for padrao in pastas for p in sorted((RAIZ / "conteudo").glob(padrao))]
     slugs = [h["slug"] for h in todas]
     if len(slugs) != len(set(slugs)):
         raise SystemExit("Há duas histórias com o mesmo nome de arquivo")

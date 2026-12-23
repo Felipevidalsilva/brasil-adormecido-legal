@@ -3,8 +3,6 @@ titulo: O morro que queimou: a noite de fogo de Vila Rica
 tipo: terror
 publicar: 2026-12-27 19:00
 resumo: Em 1720 o governador sorriu para os revoltosos e prometeu tudo. Dias depois, o morro inteiro ardia. E um homem foi escolhido para pagar.
-video: L04
-video_titulo: O Ciclo do Ouro para dormir
 fontes: "Discurso histórico e político sobre a sublevação que nas Minas houve no ano de 1720", atribuído ao Conde de Assumar (edição de Laura de Mello e Souza, 1994); Laura de Mello e Souza, "Desclassificados do ouro"; Charles Boxer, "A idade de ouro do Brasil".
 ---
 Vila Rica, junho de 1720. Noite fechada.
@@ -66,5 +64,3 @@ Setenta anos depois, naquela mesma Vila Rica, outro homem sonharia com a liberda
 Felipe dos Santos foi o primeiro aviso.
 
 Se um dia você olhar para o Morro da Queimada lá de baixo, numa noite fria de inverno, talvez tenha a impressão de ver um brilho alaranjado entre as ruínas. Deve ser a luz de alguma casa. Deve ser.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre o Ciclo do Ouro, das primeiras descobertas nas Minas ao esplendor e à decadência de Vila Rica. Coloque o fone, apague a luz e deixe a narração te levar para dentro das montanhas.

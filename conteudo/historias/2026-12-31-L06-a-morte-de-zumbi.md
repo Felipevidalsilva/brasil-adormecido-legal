@@ -3,8 +3,6 @@ titulo: Serra Dois Irmãos, 1695: a caçada ao homem que diziam ser imortal
 tipo: terror
 publicar: 2026-12-31 19:00
 resumo: Palmares tinha caído, mas o homem que os portugueses mais temiam sumiu na mata. Diziam que não podia morrer. Até que alguém revelou o caminho.
-video: L06
-video_titulo: Quilombo dos Palmares para dormir
 fontes: Carta do governador Caetano de Melo e Castro ao rei de Portugal (1696), Arquivo Histórico Ultramarino; Décio Freitas, "Palmares: a guerra dos escravos" (1971); Flávio dos Santos Gomes, "Palmares: escravidão e liberdade no Atlântico Sul" (2005).
 ---
 Serra da Barriga, Alagoas, fevereiro de 1694.
@@ -78,5 +76,3 @@ Mas os escravizados que passavam pelo Pátio do Carmo, e olhavam para cima, talv
 Que os portugueses ainda tinham medo dele. Mesmo morto.
 
 Zumbi não morre.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre o Quilombo dos Palmares, das primeiras fugas para a serra até a queda de Macaco. Coloque o fone, apague a luz e deixe a narração te levar para dentro da Serra da Barriga.

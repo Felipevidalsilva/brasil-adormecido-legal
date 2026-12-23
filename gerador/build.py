@@ -35,6 +35,8 @@ SAIDA = RAIZ / "_site"
 TZ = ZoneInfo("America/Sao_Paulo")
 CFG = json.loads((RAIZ / "site_config.json").read_text(encoding="utf-8"))
 VIDEOS_JSON = RAIZ / "dados" / "videos.json"
+# Só entram no blog vídeos publicados a partir desta data (pedido do Felipe em 23/12/2026).
+DESDE = CFG.get("videos_a_partir_de", "2026-12-23")
 SEP = "===CONTINUA==="
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
@@ -109,7 +111,7 @@ def atualiza_videos():
     conhecidos = {v["id"] for v in cache["videos"]}
     for e in ET.fromstring(feed).findall("a:entry", ns):
         vid = e.findtext("yt:videoId", namespaces=ns)
-        if vid in conhecidos:
+        if vid in conhecidos or (e.findtext("a:published", namespaces=ns) or "")[:10] < DESDE:
             continue
         cache["videos"].append({
             "id": vid,
@@ -128,6 +130,8 @@ def posts_de_videos(historias):
         return []
     novos = []
     for v in json.loads(VIDEOS_JSON.read_text(encoding="utf-8"))["videos"]:
+        if v["publicado"][:10] < DESDE:
+            continue
         nt = normaliza(v["titulo"])
         dono = next((h for h in historias if h.get("youtube") == v["id"]), None) or next(
             (h for h in historias if h.get("video_titulo") and nt.startswith(normaliza(h["video_titulo"]))), None)
@@ -296,7 +300,7 @@ def pagina_inicial(hs, ultimo_video):
     video = ""
     if ultimo_video:
         video = f"""<section class="faixa canal"><div class="canal-txt"><span class="selo">Novo no canal</span>
-<h2>{esc(ultimo_video['titulo'])}</h2><p>Narração calma, história real do Brasil. Para ouvir de olhos fechados.</p>
+<h2>{esc(ultimo_video['titulo'])}</h2><p>O vídeo mais novo do canal Brasil Adormecido.</p>
 <a class="botao-contorno" href="https://www.youtube.com/watch?v={esc(ultimo_video['id'])}" target="_blank" rel="noopener">Ver no YouTube</a></div>
 {youtube_embed(ultimo_video['id'])}</section>"""
     filtros = "".join(f'<button data-filtro="{k}"{" class=ativo" if k == "todas" else ""}>{v}</button>'
@@ -324,7 +328,7 @@ def pagina_sobre():
     corpo = """<section class="faixa-estreita texto-simples"><h1>Sobre</h1>
 <p>Histórias Proibidas do Brasil é o blog do canal Brasil Adormecido. Aqui contamos histórias que aconteceram de verdade, com o clima de um conto de terror ou de um romance: amantes de imperadores, prisioneiros da Inquisição, cangaceiros, rainhas que enlouqueceram, cartas que ficaram escondidas por séculos.</p>
 <p>Toda história traz as fontes no final. Quando um fato é lenda ou boato da época, dizemos isso no texto.</p>
-<p>Uma história nova sai todos os dias. Quando um vídeo longo sai no canal, a história dele também chega aqui.</p>
+<p>Uma história nova sai todos os dias. Quando um vídeo novo sai no canal, ele também aparece aqui.</p>
 <p>O conteúdo é para maiores de 18 anos: há violência histórica e temas de amor e desejo, sempre sem cenas explícitas.</p></section>"""
     return pagina(f"Sobre | {CFG['nome']}", corpo, "Quem somos e como escolhemos as histórias.", "sobre.html")
 
@@ -368,11 +372,8 @@ def main():
     if not hs:
         raise SystemExit("Nenhuma história publicada ainda")
     videos = json.loads(VIDEOS_JSON.read_text(encoding="utf-8"))["videos"] if VIDEOS_JSON.exists() else []
+    videos = [v for v in videos if v["publicado"][:10] >= DESDE]
     ultimo = videos[-1] if videos else None
-    if not ultimo:
-        com_video = [h for h in hs if h.get("youtube")]
-        if com_video:
-            ultimo = {"id": com_video[0]["youtube"], "titulo": com_video[0]["titulo"]}
 
     if SAIDA.exists():
         shutil.rmtree(SAIDA)

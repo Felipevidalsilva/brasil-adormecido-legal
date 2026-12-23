@@ -3,8 +3,6 @@ titulo: A missa que não terminou: o Natal de sangue em Santos, 1591
 tipo: terror
 publicar: 2027-01-10 19:00
 resumo: No Natal de 1591, Santos inteira rezava de joelhos. Ninguém ouviu os remos no canal. Até as botas pararem na porta da igreja.
-video: L10
-video_titulo: Piratas e invasores no Brasil colonial para dormir
 fontes: Anthony Knivet, "As incríveis aventuras e estranhos infortúnios de Anthony Knivet" (relato publicado por Samuel Purchas, 1625); relato de John Jane sobre a última viagem de Cavendish, em Richard Hakluyt, "Principal Navigations" (1600).
 ---
 Vila de Santos, capitania de São Vicente. Dia de Natal de 1591.
@@ -58,5 +56,3 @@ A morte que ele trouxe para Santos no Natal acabou indo atrás dele, navio por n
 E a vila não esqueceu. Depois de 1591, o litoral passou a olhar o mar de outro jeito. Cada vela branca no horizonte podia ser um navio mercante. Ou podia ser o começo de outro Natal como aquele.
 
 Se um dia você entrar numa igreja antiga do litoral paulista, em silêncio, durante a missa, preste atenção na porta atrás de você. Foi assim que começou em 1591. Com um passo no adro. E o ranger de couro molhado que ninguém quis ouvir a tempo.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre piratas e invasores no Brasil colonial. Coloque o fone, apague a luz e deixe a narração te levar até o dia em que o inimigo chegou pelo mar.

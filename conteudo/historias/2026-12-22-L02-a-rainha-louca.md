@@ -3,8 +3,6 @@ titulo: Os gritos do Convento do Carmo: a rainha louca no Rio de Janeiro
 tipo: terror
 publicar: 2026-12-22 19:00
 resumo: Ela cruzou o oceano em 1808. Por oito anos, de madrugada, o centro do Rio acordou com os gritos de uma rainha.
-video: L02
-video_titulo: A Família Real no Brasil para dormir
 fontes: Laurentino Gomes, "1808"; Jurandir Malerba, "A Corte no exílio".
 ---
 Lisboa, 29 de novembro de 1807.
@@ -72,5 +70,3 @@ Os gritos pararam.
 Mas o prédio continua lá, na Praça Quinze, no coração do Rio. Milhares de pessoas passam na frente dele todos os dias, com pressa, de fone de ouvido, sem olhar para cima.
 
 E há quem diga que, nas madrugadas mais quietas, quando o centro esvazia e só se ouve o mar, aquelas janelas altas nunca ficaram completamente em silêncio.
-
-Essa é só uma das histórias do nosso vídeo longo sobre a Família Real no Brasil. Coloque o fone, apague a luz e venha passar a noite em 1808.

@@ -3,8 +3,6 @@ titulo: A irlandesa e o ditador: do salão de Paris à cova em Cerro Corá
 tipo: romance
 publicar: 2027-01-12 19:00
 resumo: Ela o seduziu num salão de Paris. Dezesseis anos depois, no meio da mata, cavava a cova dele com as próprias mãos.
-video: L11
-video_titulo: A Guerra do Paraguai para dormir
 fontes: Michael Lillis e Ronan Fanning, "The Lives of Eliza Lynch: Scandal and Courage" (2009); Francisco Doratioto, "Maldita guerra: nova história da Guerra do Paraguai" (2002).
 ---
 Paris, 1854.
@@ -66,5 +64,3 @@ Elisa morreu em Paris, em 1886, pobre e esquecida. Na mesma cidade de espelhos e
 Quase um século depois, em 1961, o governo paraguaio levou os restos dela de volta para Assunção. A mulher que a elite fingia não ver virou, ali, heroína nacional.
 
 Se um dia você entrar na mata de Cerro Corá ao entardecer, fale baixo. Foi ali que uma mulher de Paris cavou, quase sozinha, o fim de um amor e de um país.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre a Guerra do Paraguai. Coloque o fone, apague a luz e deixe a narração te levar até a última noite de Cerro Corá.

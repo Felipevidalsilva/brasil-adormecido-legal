@@ -3,8 +3,6 @@ titulo: O porão do Palhaço: duzentos e cinquenta e seis desceram a escada, qua
 tipo: terror
 publicar: 2027-01-07 19:00
 resumo: Belém, 1823. Centenas de presos são empurrados para o porão de um navio chamado Palhaço. A escotilha se fecha. Ninguém vem abrir.
-video: L09
-video_titulo: As revoltas do período regencial para dormir
 fontes: Domingos Antônio Raiol, "Motins Políticos ou História dos Principais Acontecimentos Políticos da Província do Pará" (1865-1890); Magda Ricci, estudos sobre a Cabanagem.
 ---
 Belém do Pará, 20 de outubro de 1823. Noite.
@@ -68,5 +66,3 @@ Se você estiver um dia no cais, de noite, com o ar parado e a maré batendo dev
 Duzentos e cinquenta e seis homens desceram uma escada. Quatro subiram de volta.
 
 Os outros nunca saíram daquele escuro.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre as revoltas do período regencial, da Cabanagem à Farroupilha. Coloque o fone, apague a luz e deixe a narração te levar até o Brasil sem imperador.

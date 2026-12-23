@@ -3,8 +3,6 @@ titulo: Casada com um retrato: a noiva que fez a Independência e morreu esqueci
 tipo: romance
 publicar: 2026-12-29 19:00
 resumo: Ela se apaixonou por um retrato e cruzou o oceano para encontrá-lo. Ganhou um império, um marido de carne e osso e um fim que até hoje gera sussurros.
-video: L05
-video_titulo: A Independência do Brasil para dormir
 fontes: "Cartas de uma imperatriz", org. Bettina Kann e Patrícia Souza Lima (2006); Paulo Rezzutti, "D. Leopoldina: a história não contada" (2017); Carlos H. Oberacker Jr., "A imperatriz Leopoldina: sua vida e sua época" (1973).
 ---
 Viena, 1817. Um quarto de palácio, tarde da noite.
@@ -68,5 +66,3 @@ Mas o povo do Rio chorou Leopoldina como uma santa. E olhou para Domitila como q
 A arquiduquesa que se apaixonou por um retrato terminou sozinha num quarto quente, com a vela quase no fim.
 
 Como em Viena. Só que, desta vez, ninguém veio buscá-la.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre a Independência do Brasil, da chegada da corte em 1808 ao grito do Ipiranga. Coloque o fone, apague a luz e deixe a narração te levar até 1822.

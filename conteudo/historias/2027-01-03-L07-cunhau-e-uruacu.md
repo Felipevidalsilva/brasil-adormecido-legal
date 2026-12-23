@@ -3,8 +3,6 @@ titulo: A missa de Cunhaú: o domingo em que as portas da capela se fecharam por
 tipo: terror
 publicar: 2027-01-03 19:00
 resumo: Rio Grande do Norte, 1645. O padre ergue a hóstia. Atrás dos fiéis ajoelhados, a porta da capela começa a ranger. Alguém está trancando por fora.
-video: L07
-video_titulo: O Brasil Holandês para dormir
 fontes: Frei Manuel Calado, "O Valeroso Lucideno" (1648); Diogo Lopes de Santiago, "História da Guerra de Pernambuco"; Evaldo Cabral de Mello, "Olinda Restaurada" (1975); processo de canonização dos Mártires de Cunhaú e Uruaçu (2017).
 ---
 Engenho Cunhaú, capitania do Rio Grande, 16 de julho de 1645. Domingo.
@@ -54,5 +52,3 @@ Hoje, em Uruaçu, há um monumento aos mártires. Em Cunhaú, as ruínas do enge
 Quem visita costuma falar de uma coisa só: o silêncio. Não é o silêncio de um lugar vazio. É um silêncio atento, de quem está ajoelhado e não pode virar a cabeça.
 
 Se um dia você estiver ali num domingo de manhã e o vento parar de repente, não vire a cabeça. Escute. Às vezes a memória de um lugar faz barulho de madeira velha, como uma porta que não existe mais se fechando de novo.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre o Brasil Holandês, de Maurício de Nassau à guerra que expulsou a Companhia das Índias. Coloque o fone, apague a luz e deixe a narração te levar até o Recife do século 17.

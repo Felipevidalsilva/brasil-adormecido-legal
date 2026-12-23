@@ -3,8 +3,6 @@ titulo: O cofre da Condessa: as cartas que o imperador escreveu à luz de vela
 tipo: romance
 publicar: 2027-01-05 19:00
 resumo: Por mais de trinta anos, o homem mais sério do Brasil escreveu cartas que ninguém deveria ler. Todas para a mesma mulher. Casada.
-video: L08
-video_titulo: D. Pedro II para dormir
 fontes: Alcindo Sodré (org.), "Abrindo um cofre: cartas de D. Pedro II à Condessa de Barral" (1956); Mary del Priore, "Condessa de Barral: a paixão do imperador" (2008); José Murilo de Carvalho, "D. Pedro II" (2007).
 ---
 Palácio de São Cristóvão, Rio de Janeiro, 1856. Uma tarde de calor parado.
@@ -64,5 +62,3 @@ O homem que governou o Brasil por quase meio século terminou longe do país, se
 Mas o cofre ficou. E, se você abrir aquelas cartas numa noite de silêncio, à luz de uma vela, vai sentir uma coisa estranha.
 
 A sensação de que alguém, por cima do seu ombro, ainda está esperando que ela responda.
-
-Essa história é um dos capítulos do nosso vídeo longo sobre D. Pedro II, do menino que virou imperador aos 5 anos ao velho que morreu no exílio. Coloque o fone, apague a luz e deixe a narração te levar até o palácio de São Cristóvão.

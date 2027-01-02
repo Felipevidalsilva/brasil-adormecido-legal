@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://felipevidalsilva.github.io/brasil-adormecido-legal/sitemap.xml
